@@ -42,6 +42,6 @@
             Padding="10,4"/>
         </WrapPanel>
 
-        <Canvas Grid.Row="1" x:Name="MyCanvas" Background="White" Margin="10"/>
+        <Canvas Grid.Row="1" x:Name="Canvas" Background="White" Margin="10"/>
     </Grid>
 </Window>
