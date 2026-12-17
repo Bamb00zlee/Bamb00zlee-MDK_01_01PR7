@@ -17,6 +17,7 @@ namespace Canvas.Classes
             CenterY = centerY;
         }
 
+        // конструктор для реализация рисования
         public abstract void Draw(System.Windows.Controls.Canvas canvas);
     }
 }
