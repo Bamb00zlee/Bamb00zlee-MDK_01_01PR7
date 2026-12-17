@@ -22,7 +22,7 @@
             <TextBlock Text="Диаметр:" VerticalAlignment="Center"/>
             <TextBox x:Name="txtD" Width="50" Margin="5,0,10,0"/>
 
-            <Button Content="Окружность" Click="DrawCircle_Click"
+            <Button Content="Окружность" Click="Get_Circle"
             Background="Black" Foreground="White"
             Padding="10,4" Margin="0,0,5,0"/>
 
@@ -33,11 +33,11 @@
             <TextBlock Text="C:" VerticalAlignment="Center"/>
             <TextBox x:Name="txtC" Width="40" Margin="5,0,10,0"/>
 
-            <Button Content="Треугольник" Click="DrawTriangle_Click"
+            <Button Content="Треугольник" Click="Get_Trangl"
             Background="Black" Foreground="White"
             Padding="10,4" Margin="0,0,5,0"/>
 
-            <Button Content="Очистить" Click="Clear_Click"
+            <Button Content="Очистить" Click="Clear"
             Background="Black" Foreground="White"
             Padding="10,4"/>
         </WrapPanel>
